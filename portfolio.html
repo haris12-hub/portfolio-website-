@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Haris | Front-End Developer</title>
+  <meta name="description" content="Portfolio of Muhammad Haris, a Front-End Developer student at Aptech skilled in HTML5, CSS3, JavaScript, jQuery, Bootstrap 5 and GitHub.">
+  <meta name="author" content="Muhammad Haris">
+  <link rel="stylesheet" href="portfolio.css">
+
+  <!-- Google Fonts: Sora for headings, Inter for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand logo" href="#hero">MH<span class="accent">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a href="#contact" class="btn btn-glow btn-sm">Hire Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <header id="hero" class="hero-section d-flex align-items-center">
+    <div class="grid-overlay"></div>
+    <div class="glow glow-cyan"></div>
+    <div class="glow glow-violet"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center gx-5">
+
+        <div class="col-lg-7 order-2 order-lg-1 reveal">
+          <span class="eyebrow-pill"><i class="fa-solid fa-bolt"></i> Available for opportunities</span>
+          <h1 class="hero-name mt-3">Muhammad <span class="accent">Haris</span></h1>
+          <p class="hero-role">Front-End Developer &middot; Aptech Student</p>
+          <p class="hero-intro">
+            Hi, I'm Muhammad Haris, a passionate Front-End Developer and Aptech student
+            who enjoys creating modern, responsive, and user-friendly websites.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#contact" class="btn btn-glow btn-lg">Hire Me</a>
+            <a href="#projects" class="btn btn-ghost btn-lg">View Projects</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 order-1 order-lg-2 text-center mb-5 mb-lg-0 reveal">
+          <div class="profile-frame mx-auto">
+            <img src="https://i.pravatar.cc/460?img=51" alt="Muhammad Haris, Front-End Developer" class="profile-img">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+  </header>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <p class="section-label text-center">About Me</p>
+      <h2 class="section-title text-center mb-5">Front-end developer in the making</h2>
+
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 reveal">
+          <div class="glass-panel p-2">
+            <img src="https://i.pravatar.cc/520?img=51" alt="Muhammad Haris at work" class="img-fluid rounded-4">
+          </div>
+        </div>
+
+        <div class="col-lg-7 reveal">
+          <h3 class="mb-3">Aptech student, aspiring Front-End Developer</h3>
+          <p class="text-soft">
+            I'm Muhammad Haris, currently studying Front-End Development at
+            <strong>Aptech</strong>. I'm passionate about web development and continuously
+            learning new tools and techniques to build better, faster, and more accessible
+            websites.
+          </p>
+          <p class="text-soft mb-4">
+            Every project I take on — big or small — is a chance to refine my craft, whether
+            that's perfecting a responsive layout, writing cleaner JavaScript, or learning
+            how to collaborate better using GitHub.
+          </p>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="mini-stat"><i class="fa-solid fa-graduation-cap"></i><div><strong>Aptech</strong><span>Front-End Program</span></div></div>
+            </div>
+            <div class="col-sm-6">
+              <div class="mini-stat"><i class="fa-solid fa-mug-hot"></i><div><strong>Always Learning</strong><span>New tools &amp; frameworks</span></div></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-glow mt-4">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section id="skills" class="section-padding section-alt">
+    <div class="container">
+      <p class="section-label text-center">Skills</p>
+      <h2 class="section-title text-center mb-5">My technical toolkit</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-html5 skill-icon"></i>
+            <h5>HTML5</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="92" style="width:0%"></div></div>
+            <span class="skill-pct">92%</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt skill-icon"></i>
+            <h5>CSS3</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="88" style="width:0%"></div></div>
+            <span class="skill-pct">88%</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-js skill-icon"></i>
+            <h5>JavaScript</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="78" style="width:0%"></div></div>
+            <span class="skill-pct">78%</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-solid fa-wand-magic-sparkles skill-icon"></i>
+            <h5>jQuery</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="74" style="width:0%"></div></div>
+            <span class="skill-pct">74%</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-bootstrap skill-icon"></i>
+            <h5>Bootstrap 5</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="90" style="width:0%"></div></div>
+            <span class="skill-pct">90%</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="skill-card">
+            <i class="fa-brands fa-github skill-icon"></i>
+            <h5>GitHub</h5>
+            <div class="progress custom-progress"><div class="progress-bar" data-width="82" style="width:0%"></div></div>
+            <span class="skill-pct">82%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <p class="section-label text-center">Projects</p>
+      <h2 class="section-title text-center mb-5">Things I've built</h2>
+
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=600&auto=format&fit=crop" alt="Personal Portfolio Website" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>Personal Portfolio Website</h5>
+              <p class="text-soft small">A fully responsive portfolio built with HTML5, CSS3, and Bootstrap 5 to showcase my skills and work.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=600&auto=format&fit=crop" alt="Responsive Landing Page" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>Responsive Landing Page</h5>
+              <p class="text-soft small">A conversion-focused landing page with clean typography and smooth scroll animations.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop" alt="Business Website" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>Business Website</h5>
+              <p class="text-soft small">A multi-page business site that adapts cleanly across mobile, tablet, and desktop.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=600&auto=format&fit=crop" alt="Bootstrap Website" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>Bootstrap Website</h5>
+              <p class="text-soft small">A complete multi-section site built entirely with the Bootstrap 5 grid and components.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?q=80&w=600&auto=format&fit=crop" alt="JavaScript Calculator" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>JavaScript Calculator</h5>
+              <p class="text-soft small">A fully functional calculator app built with vanilla JavaScript and careful edge-case handling.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=600&auto=format&fit=crop" alt="To-Do List Application" class="img-fluid">
+            </div>
+            <div class="project-body">
+              <h5>To-Do List Application</h5>
+              <p class="text-soft small">An interactive task manager with jQuery-powered add, complete, and delete functionality.</p>
+              <div class="d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+                <a href="#" class="btn btn-sm btn-glow">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION SECTION ===================== -->
+  <section id="education" class="section-padding section-alt">
+    <div class="container">
+      <p class="section-label text-center">Education</p>
+      <h2 class="section-title text-center mb-5">Web development learning journey</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="edu-timeline">
+
+            <div class="edu-item reveal">
+              <div class="edu-dot"><i class="fa-solid fa-school"></i></div>
+              <div class="edu-card">
+                <span class="edu-date">In Progress</span>
+                <h5>Front-End Development Program — Aptech Institute</h5>
+                <p class="text-soft mb-0">
+                  Learning HTML5, CSS3, JavaScript, jQuery, Bootstrap 5, and GitHub through
+                  guided lessons and hands-on projects designed to build real, job-ready skills.
+                </p>
+              </div>
+            </div>
+
+            <div class="edu-item reveal">
+              <div class="edu-dot"><i class="fa-solid fa-laptop-code"></i></div>
+              <div class="edu-card">
+                <span class="edu-date">Ongoing</span>
+                <h5>Practical Project Building</h5>
+                <p class="text-soft mb-0">
+                  Applying classroom concepts by building and version-controlling personal
+                  projects on GitHub to strengthen real-world development habits.
+                </p>
+              </div>
+            </div>
+
+            <div class="edu-item reveal">
+              <div class="edu-dot"><i class="fa-solid fa-flag-checkered"></i></div>
+              <div class="edu-card">
+                <span class="edu-date">Next Step</span>
+                <h5>Junior Front-End Developer Role</h5>
+                <p class="text-soft mb-0">
+                  Working toward an internship or junior front-end position to apply these
+                  skills in a professional team environment.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <p class="section-label text-center">Contact</p>
+      <h2 class="section-title text-center mb-5">Let's build something together</h2>
+
+      <div class="row g-5">
+
+        <div class="col-lg-5 reveal">
+          <p class="text-soft mb-4">
+            I'm open to junior front-end roles, internships, and freelance work.
+            Reach out below — I'd love to hear from you.
+          </p>
+
+          <div class="contact-row"><i class="fa-solid fa-envelope"></i><span>muhammad.haris@example.com</span></div>
+          <div class="contact-row"><i class="fa-solid fa-phone"></i><span>+92 300 0000000</span></div>
+          <div class="contact-row"><i class="fa-brands fa-github"></i><span>github.com/muhammadharis</span></div>
+          <div class="contact-row"><i class="fa-brands fa-linkedin"></i><span>linkedin.com/in/muhammadharis</span></div>
+
+          <div class="social-icons mt-4">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-7 reveal">
+          <!-- Contact form — validated client-side via script.js, no backend wired up -->
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="name">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="email">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="subject">Subject</label>
+                <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-glow btn-lg">Send Message</button>
+                <span id="formStatus" class="ms-3"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <span class="logo">MH<span class="accent">.</span></span>
+          <p class="mb-0 small text-soft mt-2">Front-End Developer Student at Aptech</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="social-icons mb-2 justify-content-center justify-content-md-end d-flex">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+          <p class="mb-0 small text-soft">© 2026 Muhammad Haris. All Rights Reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
